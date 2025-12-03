@@ -1,6 +1,8 @@
 # AEV-PLIG-data
 This repository provides the exact train/validation/test splits used in the manuscript *"Can AI-predicted complexes teach machine learning to compute drug binding affinity?"*
 
+See here: https://doi.org/10.1021/acs.jcim.5c01848
+
 These files are provided to support reproducibility for the benchmarking of AEV-PLIG models trained on public datasets, including HiQBind, BindingNet v1, and BindingNet v2.
 
 ## Contents
